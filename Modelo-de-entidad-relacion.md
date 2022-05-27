@@ -1,0 +1,1 @@
+![](https://github.com/Laura-2001/frutigas/blob/main/frutigas-Modelo%20entidad%20relaci%C3%B3n.drawio%20(1).png)
